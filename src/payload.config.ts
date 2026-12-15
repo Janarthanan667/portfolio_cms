@@ -4,14 +4,18 @@ import path from 'path'
 import { buildConfig, PayloadRequest } from 'payload'
 import { fileURLToPath } from 'url'
 
-import { Categories } from './collections/Categories'
+import { Inquiries } from './collections/Inquiries'
 import { Media } from './collections/Media'
-import { Pages } from './collections/Pages'
-import { Posts } from './collections/Posts'
+import { Projects } from './collections/Projects'
 import { Users } from './collections/Users'
-import { Footer } from './Footer/config'
-import { Header } from './Header/config'
-import { plugins } from './plugins'
+import { About } from './globals/About'
+import { Contact } from './globals/Contact'
+import { CoreCompetencies } from './globals/CoreCompetencies'
+import { FeaturedWorks } from './globals/FeaturedWorks'
+import { Hero } from './globals/Hero'
+import { Marquee } from './globals/Marquee'
+import { SiteSettings } from './globals/SiteSettings'
+import { SkillUniverse } from './globals/SkillUniverse'
 import { defaultLexical } from '@/fields/defaultLexical'
 import { getServerSideURL } from './utilities/getURL'
 
@@ -62,10 +66,32 @@ export default buildConfig({
       connectionString: process.env.DATABASE_URL || '',
     },
   }),
-  collections: [Pages, Posts, Media, Categories, Users],
-  cors: [getServerSideURL()].filter(Boolean),
-  globals: [Header, Footer],
-  plugins,
+  collections: [
+    Projects,
+    Inquiries,
+    Media,
+    Users,
+  ],
+  cors: [
+    getServerSideURL(),
+    'http://localhost:5173',
+    'http://127.0.0.1:5173',
+  ].filter(Boolean),
+  csrf: [
+    getServerSideURL(),
+    'http://localhost:5173',
+    'http://127.0.0.1:5173',
+  ].filter(Boolean),
+  globals: [
+    Hero,
+    Marquee,
+    FeaturedWorks,
+    CoreCompetencies,
+    SkillUniverse,
+    About,
+    Contact,
+    SiteSettings,
+  ],
   secret: process.env.PAYLOAD_SECRET,
   sharp,
   typescript: {
