@@ -731,6 +731,7 @@ export interface Marquee {
 export interface FeaturedWork {
   id: number;
   title?: string | null;
+  highlightText?: string | null;
   projects?: (number | Project)[] | null;
   updatedAt?: string | null;
   createdAt?: string | null;
@@ -743,6 +744,7 @@ export interface CoreCompetency {
   id: number;
   label?: string | null;
   title?: string | null;
+  highlightText?: string | null;
   description?: string | null;
   quoteText?: string | null;
   quoteAuthor?: string | null;
@@ -767,6 +769,7 @@ export interface SkillUniverse {
   id: number;
   label?: string | null;
   title?: string | null;
+  highlightText?: string | null;
   categories?:
     | {
         slug: string;
@@ -796,6 +799,7 @@ export interface About {
   id: number;
   sectionLabel?: string | null;
   sectionTitle?: string | null;
+  highlightText?: string | null;
   profileImageUrl?: string | null;
   profileImage?: (number | null) | Media;
   experiences?:
@@ -818,6 +822,7 @@ export interface Contact {
   id: number;
   sectionLabel?: string | null;
   title?: string | null;
+  highlightText?: string | null;
   description?: string | null;
   email?: string | null;
   phone?: string | null;
@@ -894,6 +899,7 @@ export interface MarqueeSelect<T extends boolean = true> {
  */
 export interface FeaturedWorksSelect<T extends boolean = true> {
   title?: T;
+  highlightText?: T;
   projects?: T;
   updatedAt?: T;
   createdAt?: T;
@@ -906,6 +912,7 @@ export interface FeaturedWorksSelect<T extends boolean = true> {
 export interface CoreCompetenciesSelect<T extends boolean = true> {
   label?: T;
   title?: T;
+  highlightText?: T;
   description?: T;
   quoteText?: T;
   quoteAuthor?: T;
@@ -930,6 +937,7 @@ export interface CoreCompetenciesSelect<T extends boolean = true> {
 export interface SkillUniverseSelect<T extends boolean = true> {
   label?: T;
   title?: T;
+  highlightText?: T;
   categories?:
     | T
     | {
@@ -959,6 +967,7 @@ export interface SkillUniverseSelect<T extends boolean = true> {
 export interface AboutSelect<T extends boolean = true> {
   sectionLabel?: T;
   sectionTitle?: T;
+  highlightText?: T;
   profileImageUrl?: T;
   profileImage?: T;
   experiences?:
@@ -981,6 +990,7 @@ export interface AboutSelect<T extends boolean = true> {
 export interface ContactSelect<T extends boolean = true> {
   sectionLabel?: T;
   title?: T;
+  highlightText?: T;
   description?: T;
   email?: T;
   phone?: T;

@@ -13,6 +13,12 @@ export const FeaturedWorks: GlobalConfig = {
       defaultValue: 'Featured Works',
     },
     {
+      name: 'highlightText',
+      label: 'Highlight Text (Sky Blue)',
+      type: 'text',
+      defaultValue: 'Works',
+    },
+    {
       name: 'projects',
       label: 'Featured Projects',
       type: 'relationship',

@@ -17,6 +17,12 @@ export const About: GlobalConfig = {
       defaultValue: 'Hello! This is Sharmile S.',
     },
     {
+      name: 'highlightText',
+      label: 'Highlight Text (Sky Blue)',
+      type: 'text',
+      defaultValue: 'Sharmile S.',
+    },
+    {
       name: 'profileImageUrl',
       type: 'text',
       defaultValue: '/assets/images/sharmile_profile.png',

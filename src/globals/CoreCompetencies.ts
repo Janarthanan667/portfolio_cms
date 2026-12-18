@@ -18,6 +18,12 @@ export const CoreCompetencies: GlobalConfig = {
       defaultValue: 'Engineering expertise built across C++, Linux & Wireless integration',
     },
     {
+      name: 'highlightText',
+      label: 'Highlight Text (Sky Blue)',
+      type: 'text',
+      defaultValue: 'Wireless integration',
+    },
+    {
       name: 'description',
       type: 'textarea',
       defaultValue:

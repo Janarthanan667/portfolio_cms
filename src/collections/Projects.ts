@@ -116,7 +116,7 @@ export const Projects: CollectionConfig = {
           name: 'speed',
           label: 'Animation Speed (seconds)',
           type: 'number',
-          defaultValue: 20,
+          defaultValue: 6,
         },
         {
           name: 'track1',

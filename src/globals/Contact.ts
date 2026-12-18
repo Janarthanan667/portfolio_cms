@@ -17,6 +17,12 @@ export const Contact: GlobalConfig = {
       defaultValue: 'Bring Me a Hard Problem',
     },
     {
+      name: 'highlightText',
+      label: 'Highlight Text (Sky Blue)',
+      type: 'text',
+      defaultValue: 'Hard Problem',
+    },
+    {
       name: 'description',
       type: 'textarea',
     },

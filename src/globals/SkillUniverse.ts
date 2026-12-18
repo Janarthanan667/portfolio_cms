@@ -18,6 +18,12 @@ export const SkillUniverse: GlobalConfig = {
       defaultValue: 'My Skill Universe',
     },
     {
+      name: 'highlightText',
+      label: 'Highlight Text (Sky Blue)',
+      type: 'text',
+      defaultValue: 'Universe',
+    },
+    {
       name: 'categories',
       label: 'Skill Categories',
       type: 'array',
