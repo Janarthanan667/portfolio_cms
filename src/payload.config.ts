@@ -77,13 +77,13 @@ export default buildConfig({
     process.env.FRONTEND_URL,
     'http://localhost:5173',
     'http://127.0.0.1:5173',
-  ].filter(Boolean),
+  ].filter((url): url is string => Boolean(url)),
   csrf: [
     getServerSideURL(),
     process.env.FRONTEND_URL,
     'http://localhost:5173',
     'http://127.0.0.1:5173',
-  ].filter(Boolean),
+  ].filter((url): url is string => Boolean(url)),
   globals: [
     Hero,
     Marquee,

@@ -312,16 +312,18 @@ async function seedPortfolio() {
     },
   ]
 
-  for (const pillar of pillars) {
-    const existing = await payload.find({
-      collection: 'expertise',
-      where: { num: { equals: pillar.num } },
-      limit: 1,
-    })
-    if (existing.docs.length === 0) {
-      await payload.create({ collection: 'expertise', data: pillar })
-    }
-  }
+  await payload.updateGlobal({
+    slug: 'core-competencies',
+    data: {
+      items: pillars.map(({ num, category, title, desc, icon }) => ({
+        num,
+        category,
+        title,
+        desc,
+        icon: icon as 'Cpu' | 'Wifi' | 'Radio' | 'Bluetooth' | 'Network' | 'Box',
+      })),
+    },
+  })
 
   payload.logger.info('Portfolio seed completed successfully!')
   process.exit(0)
