@@ -744,6 +744,8 @@ export interface CoreCompetency {
   label?: string | null;
   title?: string | null;
   description?: string | null;
+  quoteText?: string | null;
+  quoteAuthor?: string | null;
   items?:
     | {
         num: string;
@@ -905,6 +907,8 @@ export interface CoreCompetenciesSelect<T extends boolean = true> {
   label?: T;
   title?: T;
   description?: T;
+  quoteText?: T;
+  quoteAuthor?: T;
   items?:
     | T
     | {
