@@ -73,12 +73,16 @@ export default buildConfig({
   cors: [
     getServerSideURL(),
     process.env.FRONTEND_URL,
+    'https://portfolio-cms-aw9k.onrender.com',
+    'https://sharmile-portfolio.netlify.app',
     'http://localhost:5173',
     'http://127.0.0.1:5173',
   ].filter((url): url is string => Boolean(url)),
   csrf: [
     getServerSideURL(),
     process.env.FRONTEND_URL,
+    'https://portfolio-cms-aw9k.onrender.com',
+    'https://sharmile-portfolio.netlify.app',
     'http://localhost:5173',
     'http://127.0.0.1:5173',
   ].filter((url): url is string => Boolean(url)),
